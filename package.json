@@ -1,6 +1,6 @@
 {
     "name": "@ostro/framework",
-    "version": "2.0.0-alpha.9",
+    "version": "2.0.0-alpha.10",
     "description": "MVC framework for NodeJS",
     "main": "index.js",
     "types": ".typed/index.d.ts",
@@ -32,8 +32,8 @@
         "@ostro/database": "^2.0.0-alpha.10",
         "@ostro/encryption": "^2.0.0-alpha.4",
         "@ostro/filesystem": "^2.0.0-alpha.5",
-        "@ostro/foundation": "^2.0.0-alpha.8",
-        "@ostro/http": "^2.0.0-alpha.5",
+        "@ostro/foundation": "^2.0.0-alpha.9",
+        "@ostro/http": "^2.0.0-alpha.6",
         "@ostro/logger": "^2.0.0-alpha.5",
         "@ostro/router": "^2.0.0-alpha.6",
         "@ostro/server": "^2.0.0-alpha.5",
