@@ -55,4 +55,4 @@ jobs:
           name: build-artifact
           path: build/
           include-hidden-files: true
-      - run: cd build && npm publish --access public --tag alpha --provenance
+      - run: cd build && npm publish --access public --tag latest --provenance
