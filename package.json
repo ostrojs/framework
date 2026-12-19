@@ -1,6 +1,6 @@
 {
   "name": "@ostro/framework",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "MVC framework for NodeJS",
   "main": "index.js",
   "types": ".typed/index.d.ts",
