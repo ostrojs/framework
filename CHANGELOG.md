@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.1] - 2027-01-02
+
+### Security
+- Updated minimum dependency versions to include `lodash.set` removal/replacement (`@ostro/config@^2.0.1`, `@ostro/container@^2.0.1`, `@ostro/cookie@^2.0.1`) and `bcrypt@^6.0.0` (`@ostro/encryption@^2.0.1`, #30).
+
+### Changed
+- Updated minimum dependency versions for `@ostro/router@^2.1.0` (`router.fallback()`), `@ostro/support@^2.2.0` (`mask`, `squish`, regex-safe replace), and `@ostro/validation@^2.1.0` (`uuid`, `json`).
+
 ## [2.0.1] - 2026-12-19
 
 ### Changed
